@@ -1,0 +1,24 @@
+{
+  "name": "cf_g-extension",
+  "version": "1.0.0",
+  "main": "content.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SachAI-dotcom/CF-G-Extension.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SachAI-dotcom/CF-G-Extension/issues"
+  },
+  "homepage": "https://github.com/SachAI-dotcom/CF-G-Extension#readme",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "cheerio": "^1.2.0",
+    "fs": "^0.0.1-security"
+  }
+}

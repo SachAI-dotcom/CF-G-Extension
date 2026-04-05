@@ -12,7 +12,11 @@
     {
       "matches": ["https://codeforces.com/*"],
       "js": ["content.js"],
-      "run_at": "document_end"
+      "run_at": "document_end",
+      "permissions":["activeTab"],
+      "sandbox": {
+    "pages": ["sandbox.html"]
+  }
     }
   ]
 }
